@@ -35,3 +35,7 @@ systemctl --user stop comfyui@0
 `python tools/preview.py out.png assets/NAME.png:높이`로 여러 각도를 확인하고 `src/world.js`의 `LAYOUT`에 넣는다.
 `assets/`를 바꾼 뒤에는 `node tools/pack.mjs`로 다시 묶는다.
 바닥 텍스처는 `python tools/textures.py 원본폴더 assets`로 만든다.
+
+## 라이선스
+
+[MIT](LICENSE). 날씨 자료는 [Open-Meteo](https://open-meteo.com/)(CC BY 4.0)에서 받아 온다.
