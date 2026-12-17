@@ -1,0 +1,201 @@
+{
+  "style": "single object, centered, full object visible with margin, isometric three-quarter view from slightly above, cute stylized hand-crafted miniature toy diorama piece, chunky simple shapes, rich saturated matte colors, flat even studio lighting, no cast shadow, plain pure white background",
+  "negative": "ground, floor, base, shadow, text, watermark, multiple objects, people, blurry, photo background, cropped",
+  "props": {
+    "house": {
+      "seed": 11,
+      "prompt": "a small traditional Korean hanok house with dark blue-grey curved giwa tiled roof, warm wooden pillars, cream hanji paper lattice doors, stone foundation step, small wooden maru porch",
+      "size": 140,
+      "axis": "width"
+    },
+    "kaki": {
+      "seed": 12,
+      "prompt": "a persimmon tree with a thick brown trunk, round green leafy canopy and many bright orange persimmon fruits",
+      "size": 122,
+      "axis": "height"
+    },
+    "pine": {
+      "seed": 41,
+      "prompt": "an old Korean pine tree with a tall gently curved orange-brown trunk and five separate flat cloud-like clumps of vivid fresh green needles with gaps between the clumps",
+      "size": 138,
+      "axis": "height"
+    },
+    "jars": {
+      "seed": 14,
+      "prompt": "a group of five round dark brown glazed Korean onggi earthenware jars with lids of different sizes standing on a low square stone platform",
+      "size": 86,
+      "axis": "width"
+    },
+    "lantern": {
+      "seed": 46,
+      "prompt": "a chunky Korean stone lantern, wide stone roof, large square light chamber whose four sides are big glowing bright yellow-orange windows, short thick column, wide stone base",
+      "size": 54,
+      "axis": "height"
+    },
+    "bridge": {
+      "seed": 16,
+      "prompt": "a small arched wooden garden footbridge with red-brown planks and thick simple railings",
+      "size": 90,
+      "axis": "width"
+    },
+    "pavilion": {
+      "seed": 17,
+      "prompt": "a small open Korean wooden pavilion jeongja with four thick red pillars, a raised wooden floor and a dark grey curved giwa tiled hip roof",
+      "size": 106,
+      "axis": "height"
+    },
+    "cat": {
+      "seed": 18,
+      "prompt": "a chubby orange tabby cat with white belly sitting upright, tail curled around its feet",
+      "size": 48,
+      "axis": "height"
+    },
+    "wall": {
+      "seed": 19,
+      "prompt": "a short straight segment of traditional Korean garden wall made of beige clay with round stones, topped with a row of dark grey giwa roof tiles",
+      "size": 90,
+      "axis": "width"
+    },
+    "rocks": {
+      "seed": 40,
+      "prompt": "two rounded light grey garden boulders side by side, one large and one small, bright green moss covering their tops",
+      "size": 42,
+      "axis": "width"
+    },
+    "bush": {
+      "seed": 21,
+      "prompt": "a round azalea bush covered with bright pink flowers and green leaves",
+      "size": 42,
+      "axis": "height"
+    },
+    "bench": {
+      "seed": 22,
+      "prompt": "a low square Korean wooden pyeongsang platform bench with short thick legs, a small tray with sliced red watermelon on top",
+      "size": 54,
+      "axis": "width"
+    },
+    "cherry": {
+      "seed": 50,
+      "prompt": "a cherry blossom tree in full bloom with a dark brown gently forked trunk and a wide fluffy canopy of soft pink blossoms",
+      "size": 112,
+      "axis": "height",
+      "gamma": 2
+    },
+    "cherry_summer": {
+      "seed": 51,
+      "prompt": "Change the pink blossoms into lush deep green summer leaves. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "cherry",
+      "size": 112,
+      "axis": "height"
+    },
+    "cherry_autumn": {
+      "seed": 52,
+      "prompt": "Change the pink blossoms into bright scarlet red and orange autumn leaves. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "cherry",
+      "size": 112,
+      "axis": "height"
+    },
+    "cherry_winter": {
+      "seed": 53,
+      "prompt": "Remove all blossoms. Show the bare leafless winter tree with the dark brown trunk and thick chunky bare branches spreading out. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "cherry",
+      "size": 112,
+      "axis": "height",
+      "gamma": 1.6
+    },
+    "kaki_spring": {
+      "seed": 54,
+      "prompt": "Remove all orange fruits. Make all leaves fresh light yellow-green spring leaves. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "kaki",
+      "size": 122,
+      "axis": "height",
+      "gamma": 1.5
+    },
+    "kaki_summer": {
+      "seed": 55,
+      "prompt": "Remove all orange fruits. Make all leaves deep rich green. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "kaki",
+      "size": 122,
+      "axis": "height"
+    },
+    "kaki_winter": {
+      "seed": 56,
+      "prompt": "Remove all leaves. Show the bare leafless winter tree with the thick brown trunk and thick chunky bare branches, with only five orange persimmon fruits left hanging on the branches. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "kaki",
+      "size": 122,
+      "axis": "height"
+    },
+    "bush_summer": {
+      "seed": 57,
+      "prompt": "Remove all pink flowers, only lush green leaves. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "bush",
+      "size": 42,
+      "axis": "height"
+    },
+    "bush_autumn": {
+      "seed": 58,
+      "prompt": "Remove all pink flowers and turn all the leaves into rusty red and orange autumn leaves. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "bush",
+      "size": 42,
+      "axis": "height"
+    },
+    "bush_winter": {
+      "seed": 69,
+      "prompt": "Remove all pink flowers and recolor every leaf to dry dull brown, no green anywhere. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "bush",
+      "size": 42,
+      "axis": "height"
+    },
+    "bench_spring": {
+      "seed": 60,
+      "prompt": "Replace the watermelon with a small plate of round white and pink flower rice cakes. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "bench",
+      "size": 54,
+      "axis": "width",
+      "yaw": 45
+    },
+    "bench_autumn": {
+      "seed": 61,
+      "prompt": "Replace the watermelon with a pile of three bright orange persimmons. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "bench",
+      "size": 54,
+      "axis": "width"
+    },
+    "bench_winter": {
+      "seed": 62,
+      "prompt": "Replace the watermelon with a small brass kettle and a white cup. Keep the same object, same shape, same size, same camera angle, same toy style and the plain pure white background, no shadow, nothing on the ground.",
+      "from": "bench",
+      "size": 54,
+      "axis": "width"
+    }
+  },
+  "textures": {
+    "grass": {
+      "seed": 31,
+      "prompt": "seamless top-down texture of lush short green lawn grass with subtle darker and lighter patches and a few tiny white and yellow wildflowers, flat even lighting, stylized game texture"
+    },
+    "path": {
+      "seed": 32,
+      "prompt": "seamless top-down texture of irregular flat grey-beige stepping stones set tightly in sandy soil, flat even lighting, stylized game texture"
+    },
+    "wood": {
+      "seed": 33,
+      "prompt": "seamless top-down texture of warm walnut wooden planks running horizontally with visible grain, flat even lighting, stylized game texture"
+    },
+    "grass_spring": {
+      "seed": 80,
+      "from": "grass",
+      "prompt": "Make the grass a slightly lighter fresh soft green with more tiny white and yellow wildflowers. Keep the flat top-down view and the same texture style."
+    },
+    "grass_autumn": {
+      "seed": 71,
+      "from": "grass",
+      "prompt": "Turn the grass into fading olive and golden autumn grass. Keep the flat top-down view and the same texture style."
+    },
+    "grass_winter": {
+      "seed": 82,
+      "from": "grass",
+      "prompt": "Recolor the grass to warm golden tan hay color, dry dormant winter lawn, brown soil showing through, no flowers. Keep the flat top-down view and the same texture style."
+    }
+  }
+}

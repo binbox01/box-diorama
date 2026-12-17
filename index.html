@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>창가의 상자</title>
+<link rel="icon" href="data:,">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { height: 100%; overflow: hidden; background: #10141f; color: #fff; font: 500 15px/1.5 "Pretendard", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; }
+  [hidden] { display: none !important; }
+  #view { position: fixed; inset: 0; image-rendering: pixelated; touch-action: none; cursor: grab; outline: none; }
+  #view:active { cursor: grabbing; }
+  #info { position: fixed; left: 28px; top: 24px; pointer-events: none; text-shadow: 0 1px 3px #0009, 0 0 14px #0006; }
+  #clock { font-size: 40px; font-weight: 700; line-height: 1.15; font-variant-numeric: tabular-nums; }
+  #info a { pointer-events: auto; color: inherit; font-size: 12px; opacity: .8; }
+  #panel { position: fixed; left: 50%; bottom: max(20px, env(safe-area-inset-bottom)); transform: translateX(-50%); width: min(800px, calc(100vw - 24px));
+    display: flex; flex-wrap: wrap; gap: 10px 14px; align-items: center; padding: 12px 16px; background: #141a28f2; border-radius: 10px; }
+  #panel label { display: flex; gap: 10px; align-items: center; }
+  #panel label:first-child { flex: 1 1 220px; }
+  #time { flex: 1; min-width: 0; accent-color: #f2b25c; height: 32px; }
+  button, select { font: inherit; color: #fff; background: #2c3549; border: 0; border-radius: 7px; padding: 6px 12px; min-height: 36px; cursor: pointer; }
+  button:hover, select:hover { background: #3a4560; }
+  :focus-visible { outline: 2px solid #f2b25c; outline-offset: 2px; }
+  #open { position: fixed; left: 50%; bottom: 9vh; transform: translateX(-50%); font-size: 18px; font-weight: 700; padding: 12px 30px; background: #f2b25c; color: #33200b; }
+  #open:hover { background: #ffc878; }
+  #open:disabled { background: #2c3549; color: #c8cedb; cursor: default; }
+  #error { position: fixed; inset: auto 24px 40vh; text-align: center; font-size: 18px; }
+  @media (max-width: 560px) { #info { left: 18px; top: 16px; } #clock { font-size: 30px; } }
+</style>
+<canvas id="view" tabindex="0" role="img" aria-label="지금 시각과 날씨가 담긴 한옥 마당 디오라마. 끌거나 화살표 키로 돌려 볼 수 있습니다."></canvas>
+<div id="info">
+  <div id="clock"></div>
+  <div id="date"></div>
+  <div id="weather" aria-live="polite"></div>
+  <a href="https://open-meteo.com/" target="_blank" rel="noopener">날씨 자료: Open-Meteo.com</a>
+</div>
+<button id="open" disabled>상자를 꾸리는 중…</button>
+<div id="panel" hidden>
+  <label>시간 <input id="time" type="range" min="0" max="1439"></label>
+  <button id="now" hidden>지금</button>
+  <label>계절
+    <select id="season">
+      <option value="real">지금 계절</option><option value="0">봄</option><option value="1">여름</option>
+      <option value="2">가을</option><option value="3">겨울</option>
+    </select>
+  </label>
+  <label>날씨
+    <select id="sky">
+      <option value="real">실제 날씨</option><option value="0">맑음</option><option value="3">흐림</option>
+      <option value="63">비</option><option value="73">눈</option><option value="45">안개</option>
+    </select>
+  </label>
+  <button id="locate"></button>
+</div>
+<p id="error" role="alert" hidden></p>
+<script src="src/assets.js"></script>
+<script src="src/world.js"></script>
+<script src="src/sky.js"></script>
+<script src="src/shaders.js"></script>
+<script src="src/renderer.js"></script>
+<script src="src/main.js"></script>
+</html>
